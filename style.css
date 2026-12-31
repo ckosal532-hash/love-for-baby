@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+:root { --pink:#ff6f9f; --deep:#e94e86; --light:#fff0f5; }
+body {
+  margin:0; min-height:100vh; display:grid; place-items:center; padding:24px;
+  overflow-x:hidden; font-family:"Poppins","Battambang",sans-serif;
+  background: radial-gradient(circle at 15% 15%, #ffe1ed, transparent 35%),
+              radial-gradient(circle at 85% 85%, #ffc6dc, transparent 38%),
+              linear-gradient(135deg,#fff4f8,#ffd5e5);
+  color:#74364f;
+}
+.card {
+  position:relative; z-index:1; width:min(100%,560px); padding:42px 34px 30px;
+  text-align:center; background:rgba(255,255,255,.88); border:1px solid #fff;
+  border-radius:30px; box-shadow:0 20px 60px rgba(190,70,120,.18);
+  backdrop-filter:blur(12px); animation:appear .8s ease both;
+}
+.top-heart { font-size:48px; animation:pulse 1.5s infinite; }
+.eyebrow { margin:8px 0; color:#d96b91; letter-spacing:2px; font-size:11px; font-weight:700; }
+h1 { font-size:clamp(25px,5vw,34px); margin:10px 0; color:#d94f83; }
+.intro { margin:8px 0 22px; color:#987083; }
+.letter { background:#fff2f7; border:1px dashed #f5a6c1; border-radius:22px; padding:23px 18px; }
+.letter-icon { font-size:34px; }
+.letter p { font-family:"Battambang","Poppins",sans-serif; font-size:19px; line-height:1.8; margin:8px 0; color:#9d3e68; }
+.letter .subtext { font-size:13px; color:#ad8295; }
+.buttons { display:flex; justify-content:center; align-items:center; gap:14px; margin:25px 0 12px; min-height:52px; }
+button { border:0; border-radius:999px; padding:13px 27px; font:600 15px "Poppins","Battambang",sans-serif; cursor:pointer; transition:transform .2s,box-shadow .2s; }
+button:focus-visible { outline:3px solid #9f3c67; outline-offset:4px; }
+.yes-btn { color:white; background:linear-gradient(135deg,#ff82ad,#ed4e87); box-shadow:0 8px 20px #f5a1bd; }
+.yes-btn:hover { transform:translateY(-3px) scale(1.04); box-shadow:0 12px 24px #ef9ab8; }
+.no-btn { color:#bd6385; background:#ffe5ef; border:1px solid #f7c1d4; }
+.hint { font-size:11px; color:#b18b9b; }
+.signature { margin:24px 0 0; padding-top:16px; border-top:1px solid #f8dce7; font-size:12px; color:#ad8295; }
+.floating-hearts { position:fixed; inset:0; overflow:hidden; pointer-events:none; }
+.float-heart { position:absolute; bottom:-40px; opacity:0; animation:floatUp linear forwards; }
+.success { position:fixed; z-index:5; inset:0; display:grid; place-items:center; padding:20px; background:rgba(255,220,235,.78); backdrop-filter:blur(8px); }
+.hidden { display:none; }
+.success-card { width:min(100%,480px); text-align:center; padding:38px 25px; border-radius:28px; background:white; box-shadow:0 20px 60px #d8799b55; animation:appear .5s ease both; }
+.big-heart { font-size:72px; animation:pulse .8s infinite; }
+.success-card h2 { color:#df5286; font-family:"Battambang",sans-serif; line-height:1.7; }
+.success-card p:not(.eyebrow) { font-family:"Battambang",sans-serif; line-height:1.9; }
+.success-card button { margin-top:12px; color:white; background:#ef6b9a; }
+@keyframes floatUp { 0% { transform:translateY(0) rotate(0); opacity:0; } 10% {opacity:.75;} 100% {transform:translateY(-110vh) rotate(35deg); opacity:0;} }
+@keyframes pulse { 50% {transform:scale(1.13);} }
+@keyframes appear { from {opacity:0; transform:translateY(16px) scale(.98);} to {opacity:1; transform:none;} }
+@media(max-width:480px) { .card {padding:32px 20px 24px;} .buttons {gap:10px;} button {padding:12px 22px;} }
