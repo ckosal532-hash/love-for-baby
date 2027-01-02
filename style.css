@@ -27,7 +27,7 @@ button { border:0; border-radius:999px; padding:13px 27px; font:600 15px "Poppin
 button:focus-visible { outline:3px solid #9f3c67; outline-offset:4px; }
 .yes-btn { color:white; background:linear-gradient(135deg,#ff82ad,#ed4e87); box-shadow:0 8px 20px #f5a1bd; }
 .yes-btn:hover { transform:translateY(-3px) scale(1.04); box-shadow:0 12px 24px #ef9ab8; }
-.no-btn { color:#bd6385; background:#ffe5ef; border:1px solid #f7c1d4; }
+.no-btn { color:#23010f; background:#eeacd7; border:1px solid #f7c1d4; }
 .hint { font-size:11px; color:#b18b9b; }
 .signature { margin:24px 0 0; padding-top:16px; border-top:1px solid #f8dce7; font-size:12px; color:#ad8295; }
 .floating-hearts { position:fixed; inset:0; overflow:hidden; pointer-events:none; }
