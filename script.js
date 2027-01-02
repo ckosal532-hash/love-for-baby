@@ -1,7 +1,7 @@
 // កែឈ្មោះនៅទីនេះ
 const CONFIG = {
-  toName: "គីមហួង",       // ឈ្មោះអ្នកទទួល
-  fromName: "Someone who cares" // ឈ្មោះអ្នកផ្ញើ
+  toName: "ធាវី",       // ឈ្មោះអ្នកទទួល
+  fromName: "Kosal Votta" // ឈ្មោះអ្នកផ្ញើ
 };
 
 document.getElementById("toName").textContent = CONFIG.toName;
